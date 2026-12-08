@@ -1,0 +1,8 @@
+# Allowlist: keep this code-only repository free of data and generated files.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/model.py
+!/preprocessing.py
+!/training_core.py
